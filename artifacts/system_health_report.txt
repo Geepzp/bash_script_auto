@@ -1,0 +1,16 @@
+======================================
+         SYSTEM HEALTH REPORT
+======================================
+Hostname: osboxes
+Date: Thu Dec 10 04:32:15 PM EST 2026
+CPU Usage: 10%
+Memory Usage: 79%
+Disk Usage: 6%
+Running Processes: 231
+Load Average:  0.20, 0.14, 0.16
+======================================
+OK: CPU usage is normal.
+OK: Memory usage is normal.
+OK: Disk usage is normal.
+RESULT: System is healthy.
+Exit code: 0
